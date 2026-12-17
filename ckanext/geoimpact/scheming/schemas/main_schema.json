@@ -282,6 +282,21 @@
           }
         },
         {
+          "value": "meteoswiss",
+          "label": {
+              "en": "Federal Office of Meteorology and Climatology MeteoSwiss",
+              "de": "Bundesamt für Meteorologie und Klimatologie MeteoSchweiz",
+              "fr": "Office fédéral de météorologie et de climatologie MétéoSuisse",
+              "it": "Ufficio federale di meteorologia e climatologia MeteoSvizzera"
+          },
+          "url": {
+            "en": "https://www.meteoswiss.admin.ch/",
+            "de": "https://www.meteoschweiz.admin.ch/",
+            "fr": "https://www.meteosuisse.admin.ch/",
+            "it": "https://www.meteosvizzera.admin.ch/"
+          }
+        },
+        {
           "value": "swissgrid",
           "label": {
               "en": "Swissgrid",
@@ -835,6 +850,15 @@
             }
           },
           {
+            "value": "chf_per_kwh",
+            "label": {
+                "en": "CHF/kWh",
+                "de": "CHF/kWh",
+                "fr": "CHF/kWh",
+                "it": "CHF/kWh"
+            }
+          },
+          {
             "value": "chf_per_month",
             "label": {
                 "en": "CHF/month",
@@ -871,12 +895,30 @@
             }
           },
           {
+            "value": "degree_celsius",
+            "label": {
+                "en": "°C",
+                "de": "°C",
+                "fr": "°C",
+                "it": "°C"
+            }
+          },
+          {
             "value": "degree_days",
             "label": {
                 "en": "Degree days (°Cd)",
                 "de": "Gradtage (°Cd)",
                 "fr": "Degr\u00E9s-jours (°Cd)",
                 "it": "Gradi giorno (°Cd)"
+            }
+          },
+          {
+            "value": "hpa",
+            "label": {
+                "en": "hPa",
+                "de": "hPa",
+                "fr": "hPa",
+                "it": "hPa"
             }
           },
           {
@@ -943,6 +985,15 @@
             }
           },
           {
+            "value": "kwh_per_kwp_per_year",
+            "label": {
+                "en": "kWh/kWp/year",
+                "de": "kWh/kWp/Jahr",
+                "fr": "kWh/kWc/an",
+                "it": "kWh/kWp/anno"
+            }
+          },
+          {
             "value": "kwp",
             "label": {
                 "en": "kWp",
@@ -995,6 +1046,15 @@
                 "de": "m",
                 "fr": "m",
                 "it": "m"
+            }
+          },
+          {
+            "value": "m_per_s",
+            "label": {
+                "en": "m/s",
+                "de": "m/s",
+                "fr": "m/s",
+                "it": "m/s"
             }
           },
           {
@@ -1068,6 +1128,24 @@
                 "fr": "personnes/ha",
                 "it": "Persone/ha"
             }
+          },
+          {
+            "value": "w_per_m2",
+            "label": {
+                "en": "W/m²",
+                "de": "W/m²",
+                "fr": "W/m²",
+                "it": "W/m²"
+            }
+          },
+          {
+            "value": "years",
+            "label": {
+                "en": "years",
+                "de": "Jahre",
+                "fr": "ans",
+                "it": "anni"
+            }
           }
       ]
     },
@@ -1135,6 +1213,15 @@
               "de": "add-on energy simulation",
               "fr": "add-on energy simulation",
               "it": "add-on energy simulation"
+          }
+        },
+        {
+          "value": "SEP.multiload",
+          "label": {
+              "en": "SEP.multiload",
+              "de": "SEP.multiload",
+              "fr": "SEP.multiload",
+              "it": "SEP.multiload"
           }
         },
         {
@@ -1221,6 +1308,15 @@
               "de": "unregelm\u00E4ssig",
               "fr": "irr\u00E9gulier",
               "it": "irregolare"
+            }
+        },
+        {
+          "value": "on_request",
+          "label": {
+              "en": "calculated on request",
+              "de": "bei Abfrage berechnet",
+              "fr": "calcul\u00E9 \u00E0 la demande",
+              "it": "calcolato su richiesta"
             }
         }
       ]
